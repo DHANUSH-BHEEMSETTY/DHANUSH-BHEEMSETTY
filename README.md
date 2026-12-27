@@ -1,140 +1,160 @@
 <div align="center">
-  
-<img src="profile_photo.jpg" alt="Dhanush Bheemisetty" width="150" style="border-radius:50%; border: 4px solid #fff; box-shadow: 0px 4px 10px rgba(0,0,0,0.1);"/>
-<br><br>
 
-# Dhanush Bheemisetty
-**Full-Stack Developer | AI & ML Enthusiast**
+<img src="profile_photo.jpg" alt="Dhanush Bheemisetty" width="145" style="border-radius: 50%; border: 3px solid #10B981;" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=16&pause=1000&color=2E8B57&center=true&vCenter=true&width=500&lines=Building+intelligent+full-stack+applications.;Exploring+cloud-native+backend+architectures.;Actively+seeking+SDE,+Full-Stack,+and+AI+roles!" alt="Typing SVG" /></a>
+# Hey, I'm Dhanush Bheemisetty 👋
+
+### **AI Builder · Agentic Systems · Rapid Prototyper · Full-Stack Engineer**
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=1000&color=10B981&center=true&vCenter=true&width=640&lines=Building+AI+that+doesn't+just+chat+%E2%80%94+it+acts.;Idea+%E2%86%92+Working+Prototype+at+Startup+Speed.;LLMs+%E2%80%A2+RAG+%E2%80%A2+AI+Agents+%E2%80%A2+Computer+Vision;1st+Place+Winner+%40+VLaunch+Pad+2025+%F0%9F%A5%87" alt="Typing SVG" />
+</a>
 
 <br>
 
-[LinkedIn](https://www.linkedin.com/in/dhanush-bheemisetty/)  •  [Email](mailto:dhanushbheemisetty0@gmail.com)  •  [GitHub](https://github.com/DHANUSH-BHEEMSETTY)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dhanush-bheemisetty/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dhanushbheemisetty0@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DHANUSH-BHEEMSETTY)
+[![AWS](https://img.shields.io/badge/AWS-Cloud_Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)](#tech-stack--capabilities)
 
 </div>
 
+---
+
+## ⚡ The Builder Mindset
+
+> **I care most about AI and its *actions* — not just demos or prompts, but systems that perceive, reason, trigger workflows, and solve real problems fast.**
+
+| 🤖 AI That Acts | 🚀 Rapid Prototyping | 💡 Startup & Product Mindset |
+| :--- | :--- | :--- |
+| Designing agentic workflows with **LLMs, RAG, AI Agents, and Computer Vision** that make decisions and execute real-world actions (alerts, routing, scoring, automation). | Going from raw problem statement to a **live, demo-ready MVP fast** using modern full-stack tooling, prompt engineering, and hands-on **Antigravity** agentic development. | 🥇 **VLaunch Pad 2025 Winner** — I think past the code: user pain, business model, speed to validation, and shipping what matters. |
+
+- 🎓 **Education:** B.Tech CSE (AI & ML Specialization) at **VIT-AP University**
+- 🔬 **Latest Completed Build:** **SmartBuildAI** — multi-hazard real-time safety & evacuation platform *(companion research paper in preparation)*
+- 🎯 **Open To:** **SDE · AI Engineer · Full-Stack · Rapid Prototyping / Product Builder** roles
+
+---
+
+## 🛠️ Tech Stack & Capabilities
+
+### 🤖 AI, Agents & Applied ML
+![AI Agents](https://img.shields.io/badge/AI_Agents-0F172A?style=flat-square&logo=openai&logoColor=10B981)
+![LLMs](https://img.shields.io/badge/LLMs-1E293B?style=flat-square&logo=huggingface&logoColor=FFD21E)
+![RAG](https://img.shields.io/badge/RAG_Pipelines-0F766E?style=flat-square)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-4F46E5?style=flat-square)
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=google&logoColor=white)
+![Antigravity](https://img.shields.io/badge/Antigravity-Hands--On-10B981?style=flat-square&logo=google&logoColor=white)
+![YOLOv11](https://img.shields.io/badge/YOLOv11_%7C_YOLOv8-FF2D20?style=flat-square&logo=yolo&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![NetworkX](https://img.shields.io/badge/NetworkX-2C3E50?style=flat-square)
+
+### ☁️ Cloud, Product & Prototyping
+![AWS Cloud Practitioner](https://img.shields.io/badge/AWS-Cloud_Practitioner-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
+![Rapid Prototyping](https://img.shields.io/badge/Rapid_Prototyping-E11D48?style=flat-square)
+![Entrepreneurship](https://img.shields.io/badge/Entrepreneurship-7C3AED?style=flat-square)
+![Git](https://img.shields.io/badge/Git_%26_GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![REST & WebSockets](https://img.shields.io/badge/REST_%26_WebSockets-0284C7?style=flat-square)
+
+### 💻 Languages & Full-Stack Engineering
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+---
+
+## 🔥 Featured Builds
+
+### 1. 🛡️ SmartBuildAI — Smart Building Safety Monitoring `✅ Completed`
+> **AI that sees hazards and acts immediately** — unified fire/smoke detection, weapon & intrusion monitoring, Telegram dispatch, and dynamic escape routing.
+>
+> [![Source Code](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/DHANUSH-BHEEMSETTY/Smart-Building-Safety-Monitoring-Dashboard)
+> ![YOLOv11](https://img.shields.io/badge/YOLOv11n-Fire_74.78%25_mAP%4050-EF4444?style=flat-square)
+> ![Weapon](https://img.shields.io/badge/Weapon-77.43%25_mAP%4050-F59E0B?style=flat-square)
+> ![Paper](https://img.shields.io/badge/Paper-In_Preparation-6366F1?style=flat-square)
+
+- **Why it stands out:** Replaces siloed building alarms with one real-time pipeline — multi-frame temporal persistence suppresses fire false alarms, a 6-class YOLOv8s model separates real weapons (`gun`, `knife`) from everyday items (`phone`, `card`, `purse`, `bill`), Telegram dispatches rate-limited alerts, and **NetworkX** computes hazard-free evacuation paths on the fly.
+- **Stack:** `Python` · `FastAPI` · `Streamlit` · `YOLOv11` · `YOLOv8` · `OpenCV` · `NetworkX` · `Telegram Bot API`
+
+---
+
+### 2. 🧠 Smart Resume Screener `✅ Completed`
+> **Explainable LLM engineering** — deterministic candidate ranking backed by strict structured outputs instead of black-box guesses.
+>
+> [![Source Code](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/DHANUSH-BHEEMSETTY/RESUME_SCREENER)
+
+- **Why it stands out:** Uses **Google Gemini 1.5 Flash** + **Zod** schema validation to parse unstructured PDFs into reliable JSON, then runs deterministic scoring to eliminate hallucinations and present clear, explainable match breakdowns.
+- **Stack:** `React` · `TypeScript` · `Node.js` · `Gemini API` · `Zod`
+
+---
+
+### 3. 🥇 HoverCharge `🏆 1st Place — VLaunch Pad 2025`
+> **On-demand mobile EV charging platform** — built as a rapid startup prototype and pitched to victory.
+>
+> [![Live Demo](https://img.shields.io/badge/Live_Demo-10B981?style=flat-square&logo=render&logoColor=white)](https://hovercharge-react.onrender.com/)
+> [![Award](https://img.shields.io/badge/Appreciation_Letter-F59E0B?style=flat-square)](https://drive.google.com/file/d/1wEuhZrC7hCYjdq86LnA1EEZkBDLjqNnJ/view)
+
+- **Why it stands out:** Combines high-contrast product design, parallax interactions, an integrated **Gemini AI assistant**, and live **Chart.js** data storytelling — turning a bold mobility idea into a winning pitchable product.
+- **Stack:** `React 19` · `Vite` · `Gemini API` · `Chart.js` · `CSS`
+
+---
+
+<details>
+<summary><b>📦 More Shipped Projects (Click to expand)</b></summary>
+
 <br>
-<br>
 
-## 👨‍💻 About Me
+#### 🎥 Real-Time Restricted Area Monitoring
+> Ultra-low latency edge YOLO inference pushed to a live cloud dashboard via WebSockets. [![Source Code](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/DHANUSH-BHEEMSETTY/Real_Time_Restricted_Area_Monitoring_System)
+- Decouples heavy local CV inference from lightweight real-time cloud distribution using **FastAPI**, **Supabase (PostgreSQL)**, and **WebSockets**.
+- **Stack:** `Python` · `FastAPI` · `Streamlit` · `YOLO` · `Supabase` · `WebSockets`
 
-* **Background:** Computer Science undergraduate at VIT-AP University specializing in AI & ML.
-* **Engineering Focus:** Building full-stack web applications and integrating intelligent systems into real-world products.
-* **Latest Completed Project:** SmartBuildAI — a real-time computer vision dashboard for Smart Building Safety Monitoring & Evacuation *(research paper in preparation)*.
-* **Current Status:** 🚀 **Actively applying for SDE, Full-Stack, and AI/ML roles.** Open to challenging opportunities!
+#### 🔐 Legacy Wallet
+> Cloud-native digital inheritance platform built with strict privacy-first access control. [![Live Demo](https://img.shields.io/badge/Live_Demo-10B981?style=flat-square&logo=render&logoColor=white)](https://legacy-wallet-yjyw.onrender.com/)
+- Supports asset allocation across text, audio, video, and AI-assisted wills, secured with **PostgreSQL Row Level Security (RLS)**.
+- **Stack:** `React` · `TypeScript` · `Supabase (PostgreSQL)`
 
-<br>
-<br>
+</details>
 
-## 🛠️ Core Technologies
-
-**Languages**<br>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=java&logoColor=white" alt="Java" /> <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-
-**Frontend**<br>
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" /> <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" /> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
-
-**Backend, Databases & Core CS**<br>
-<img src="https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/Express.js-404D59?style=flat-square&logo=express&logoColor=white" alt="Express" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" /> <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" /> <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL" /> <img src="https://img.shields.io/badge/DBMS-005571?style=flat-square&logo=databricks&logoColor=white" alt="DBMS" /> <img src="https://img.shields.io/badge/Operating_Systems-0078D6?style=flat-square&logo=windows&logoColor=white" alt="OS" /> <img src="https://img.shields.io/badge/Computer_Networks-2C8EBB?style=flat-square&logo=cisco&logoColor=white" alt="CN" />
-
-**AI & Cloud**<br>
-<img src="https://img.shields.io/badge/YOLOv8-FF0000?style=flat-square&logo=yolo&logoColor=white" alt="YOLOv8" /> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" /> <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=google&logoColor=white" alt="Gemini" /> 
-
-<br>
-<br>
+---
 
 ## 💼 Experience
 
-**Java Developer (Intern) — SysIntelli Software and Services Pvt Ltd**
-*May 2025 – Aug 2025*
-* Developed and maintained robust, object-oriented Java applications within a fast-paced enterprise environment.
-* Proactively identified bottlenecks and debugged complex issues, leading to measurable improvements in backend performance and stability.
-* Collaborated closely with senior engineering teams to optimize the existing codebase, enforce best practices, and reduce technical debt.
-* Gained hands-on experience in the full software development lifecycle, code reviews, and production-level debugging.
+**Java Developer Intern — SysIntelli Software and Services Pvt Ltd** · *May 2025 – Aug 2025*
+- Built and maintained object-oriented Java applications in an enterprise delivery environment.
+- Diagnosed performance bottlenecks and debugged production-level issues to improve backend stability.
+- Collaborated with senior engineers on code reviews, refactoring, and full SDLC execution.
 
-<br>
-<br>
-
-## 📂 Featured Projects
-
-### 🚀 Smart Resume Screener
-> Automated, explainable candidate ranking using structured LLM outputs. **[🔗 Source Code](https://github.com/DHANUSH-BHEEMSETTY/RESUME_SCREENER)**
-
-* **The Problem:** Manual screening is slow, subjective, and inconsistent.
-* **The Solution:** A full-stack pipeline that extracts structured candidate data from PDFs using Google Gemini 1.5 Flash. It calculates deterministic match scores (preventing LLM hallucinations) and serves explainable results via a React dashboard.
-* **Tech Stack:** React • Node.js • TypeScript • Gemini API • Zod
-* **Highlights:** Strict schema validation, deterministic scoring, Explainable AI.
-* **Why It's Impressive:** Demonstrates advanced AI engineering by handling unstructured data and enforcing strict output schemas.
-
-<br>
-
-### 🚀 Smart Building Safety Monitoring (✅ Completed)
-> Real-time computer vision dashboard for multi-hazard detection, alerting, and dynamic evacuation. **[🔗 Source Code](https://github.com/DHANUSH-BHEEMSETTY/Smart-Building-Safety-Monitoring-Dashboard)**
-
-* **The Problem:** Current safety systems operate in silos; fire alarms don't calculate safe evacuation paths or filter false positives.
-* **The Solution:** Processes live video feeds using fine-tuned **YOLOv11n** (fire/smoke, 74.78% mAP@50) and **YOLOv8s/YOLOv11n** (weapon & distractor detection, 77.43% mAP@50) with multi-frame temporal false-alarm suppression, restricted-zone intrusion rules, instant Telegram alerts, and dynamic **NetworkX** (A*/Dijkstra) evacuation routing.
-* **Tech Stack:** Python • FastAPI • Streamlit • YOLOv11 • YOLOv8 • OpenCV • NetworkX • Telegram API
-* **Highlights:** Multi-hazard CV inference, temporal false-alarm suppression, distractor-aware weapon detection, dynamic graph pathfinding.
-* **Why It's Impressive:** End-to-end working prototype bridging deep learning with graph algorithms and real-time alerting *(research paper in preparation)*.
-
-<br>
-
-### 🚀 Real-Time Restricted Area Monitoring
-> Ultra-low latency object detection and cloud logging pipeline. **[🔗 Source Code](https://github.com/DHANUSH-BHEEMSETTY/Real_Time_Restricted_Area_Monitoring_System)**
-
-* **The Problem:** Physical security lacks real-time, globally accessible cloud alerting without constant refreshing.
-* **The Solution:** Local Python clients run heavy YOLO inference on webcams and push structured logs to a Supabase database. A FastAPI dashboard consumes this via WebSockets for instant, live-streaming monitoring.
-* **Tech Stack:** FastAPI • Streamlit • Supabase (PostgreSQL) • YOLO • WebSockets
-* **Highlights:** Edge AI inference, real-time WebSocket streaming, event-driven architecture.
-* **Why It's Impressive:** Highlights strong systems engineering by separating heavy local AI from lightweight, real-time cloud distribution.
-
-<br>
-
-### 🚀 HoverCharge
-> AI-driven platform for on-demand mobile EV charging discovery. **[🔗 Live Demo](https://hovercharge-react.onrender.com/)**
-
-* **The Problem:** EV adoption is bottlenecked by range anxiety and sparse infrastructure.
-* **The Solution:** A high-performance React landing page for an on-demand mobile charging startup. Features a brutalist, high-contrast UI with parallax effects, integrating Gemini API for dynamic user queries and Chart.js for visualizations.
-* **Tech Stack:** React 19 • Vite • Gemini API • Chart.js • Vanilla CSS
-* **Highlights:** AI chatbot integration, advanced CSS animations, high-performance static rendering.
-* **Why It's Impressive:** Showcases a strong product mindset, combining modern UI/UX with interactive data visualization to win the VLaunch Pad 2025 startup pitch.
-
-<br>
-
-### 🚀 Legacy Wallet
-> Secure cloud-native digital inheritance platform. **[🔗 Live Demo](https://legacy-wallet-yjyw.onrender.com/)**
-
-* **The Problem:** Managing and transferring digital/physical assets for inheritance is complex and highly privacy-sensitive.
-* **The Solution:** A digital inheritance platform allowing asset allocation through text, audio, video, and AI-assisted wills. Leverages strict Postgres Row Level Security (RLS) to guarantee data privacy.
-* **Tech Stack:** React • TypeScript • Supabase (PostgreSQL)
-* **Highlights:** Row Level Security (RLS), cloud-native storage, event-driven automated notifications.
-* **Why It's Impressive:** Addresses critical enterprise constraints by implementing deep database security and access control policies.
-
-<br>
-<br>
+---
 
 ## 🏆 Achievements
 
-* 🥇 **First Place Winner – VLaunch Pad 2025** **[📜 View Appreciation Letter](https://drive.google.com/file/d/1wEuhZrC7hCYjdq86LnA1EEZkBDLjqNnJ/view)**
-  * Successfully pitched **HoverCharge**, an AI-driven on-demand mobile EV charging startup.
-  * Recognized for combining modern technical architecture with a scalable business model to solve critical real-world EV infrastructure bottlenecks.
+- 🥇 **1st Place Winner — VLaunch Pad 2025** ([Appreciation Letter](https://drive.google.com/file/d/1wEuhZrC7hCYjdq86LnA1EEZkBDLjqNnJ/view)) — Pitched **HoverCharge**, recognized for pairing rapid product execution with a scalable real-world business model.
 
-<br>
-<br>
+---
 
 ## 📊 GitHub Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=DHANUSH-BHEEMSETTY&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=DHANUSH-BHEEMSETTY&theme=radical&hide_border=true" alt="GitHub Streak" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=DHANUSH-BHEEMSETTY&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=DHANUSH-BHEEMSETTY&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="48%" />
 </div>
 
-<br>
-<br>
+---
 
 <div align="center">
-  
-> *Building useful things, learning continuously, and occasionally breaking production.*
+
+**"Don't just build AI that talks — build AI that gets things done."**
+
+<sub>Always open to collaborating on agentic AI, rapid prototypes, and bold ideas.</sub>
 
 </div>
