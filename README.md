@@ -21,7 +21,7 @@
 
 * **Background:** Computer Science undergraduate at VIT-AP University specializing in AI & ML.
 * **Engineering Focus:** Building full-stack web applications and integrating intelligent systems into real-world products.
-* **Currently Building:** A real-time computer vision dashboard for Smart Building Safety Monitoring.
+* **Latest Completed Project:** SmartBuildAI — a real-time computer vision dashboard for Smart Building Safety Monitoring & Evacuation *(research paper in preparation)*.
 * **Current Status:** 🚀 **Actively applying for SDE, Full-Stack, and AI/ML roles.** Open to challenging opportunities!
 
 <br>
@@ -69,14 +69,14 @@
 
 <br>
 
-### 🚀 Smart Building Safety Monitoring (🚧 Work in Progress)
-> Real-time computer vision dashboard for hazard detection and dynamic evacuation.
+### 🚀 Smart Building Safety Monitoring (✅ Completed)
+> Real-time computer vision dashboard for multi-hazard detection, alerting, and dynamic evacuation. **[🔗 Source Code](https://github.com/DHANUSH-BHEEMSETTY/Smart-Building-Safety-Monitoring-Dashboard)**
 
-* **The Problem:** Current safety systems operate in silos; fire alarms don't calculate safe evacuation paths.
-* **The Solution:** Processes live video feeds using YOLOv8 to detect fire/smoke. Upon detection, it uses A* and Dijkstra pathfinding via NetworkX to dynamically calculate the safest evacuation route on a floor plan.
-* **Tech Stack:** Python • FastAPI • Streamlit • YOLOv8 • OpenCV • NetworkX
-* **Highlights:** Real-time CV inference, dynamic graph pathfinding, low-latency streaming.
-* **Why It's Impressive:** Bridges AI and traditional algorithms, running heavy machine learning concurrently with graph pathfinding.
+* **The Problem:** Current safety systems operate in silos; fire alarms don't calculate safe evacuation paths or filter false positives.
+* **The Solution:** Processes live video feeds using fine-tuned **YOLOv11n** (fire/smoke, 74.78% mAP@50) and **YOLOv8s/YOLOv11n** (weapon & distractor detection, 77.43% mAP@50) with multi-frame temporal false-alarm suppression, restricted-zone intrusion rules, instant Telegram alerts, and dynamic **NetworkX** (A*/Dijkstra) evacuation routing.
+* **Tech Stack:** Python • FastAPI • Streamlit • YOLOv11 • YOLOv8 • OpenCV • NetworkX • Telegram API
+* **Highlights:** Multi-hazard CV inference, temporal false-alarm suppression, distractor-aware weapon detection, dynamic graph pathfinding.
+* **Why It's Impressive:** End-to-end working prototype bridging deep learning with graph algorithms and real-time alerting *(research paper in preparation)*.
 
 <br>
 
